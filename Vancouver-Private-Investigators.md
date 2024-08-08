@@ -1,0 +1,1 @@
+If you're looking for discreet and _**[professional investigation services in Vancouver](https://tssecurity.ca/private-investigators-vancouver/)**_, T.S Security Canada Limited offers expert private investigators dedicated to uncovering the truth with precision and confidentiality.
