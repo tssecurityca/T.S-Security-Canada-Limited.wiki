@@ -1,0 +1,1 @@
+If you're looking for reliable _**[security guard mobile patrol services](https://tssecurity.ca/mobile-patrol/)**_, T.S Security Canada Limited provides professional patrols to ensure your property remains secure, offering peace of mind 24/7.
